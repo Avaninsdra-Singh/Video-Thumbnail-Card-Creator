@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Thumbnail Card Creator</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav>
+    <div>Nav Bar</div>
+  </nav>
+
+  <div id="inputsec">
+    <h1>Playlist card form</h1>
+    <ul>
+      <li>
+        <label for="title">Title:</label>
+        <input type="text" id="title" placeholder="Enter the title of video" name="title" required>
+      </li>
+      <li>
+        <label for="cName">Channel Name:</label>
+        <input type="text" id="cName" placeholder="Enter Channel name" name="cName" required>
+      </li>
+      <li>
+        <label for="views">Views Count:</label>
+        <input type="number" id="views" name="views" placeholder="Enter the views count" required>
+      </li>
+      <li>
+        <label for="uploadDate">Date of Upload: </label>
+        <input type="date" id="uploadDate" name="uploadDate" required>
+      </li>
+      <li>
+        <label for="thumbnail">Upload Thumbnail:</label>
+        <input type="file" id="thumbnail" name="thumbnail" accept="image/*" required>
+      </li>
+      <li>
+        <label for="duration">Video Length:</label>
+        <input type="text" name="duration" id="duration" placeholder="Enter the video length" required>
+      </li>
+      <li>
+        <button type="button" id="submitbtn" onclick="MakeIt()">Submit</button>
+      </li>
+    </ul>
+  </div>
+  <div class="container">
+    <div id="imgCont">
+      <img src="" alt="ERROR">
+      <div id="durationCont"></div>
+    </div>
+    <div id="infoCont">
+      <span id="spanHeader"></span>
+      <span id="spanSub"></span>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

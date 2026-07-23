@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: roboto;
+}
+
+body {
+    background-color: aquamarine;
+    
+}
+
+nav {
+    width: 100%;
+    background-color: aqua;
+    height: fit-content;
+}
+
+nav div {
+    padding: 10px;
+}
+
+#inputsec {
+    margin: 20px 10px;
+}
+
+#inputsec ul li {
+    list-style: none;
+    margin: 10px 0;
+}
+
+.container {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: black;
+    /* border: 2px solid red; */
+    height: fit-content;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    overflow: ellipsis;
+}
+#imgCont {
+    width: 20%;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#imgCont img {
+    max-width: 100%;
+}
+
+#infoCont {
+    line-height: 10px;
+    width: 80%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    line-height: 20px;
+}
+
+#submitbtn {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    background-color: blueviolet;
+}
+
+#spanHeader {
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+}
+
+#spanSub {
+    font-weight: 400;
+    font-size: 12px;
+    color: #aaaaaa;
+}
+
+#durationCont {
+    width: fit-content;
+    padding: 5px;
+    box-sizing: border-box;
+    background-color: rgba(0, 0, 0, 0.708);
+    color: white;
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    z-index: 100;
+}
